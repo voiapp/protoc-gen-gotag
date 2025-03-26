@@ -1,6 +1,6 @@
 module github.com/voiapp/protoc-gen-gotag
 
-go 1.23.1
+go 1.21
 
 retract v0.6.0
 
